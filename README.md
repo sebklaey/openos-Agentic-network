@@ -258,13 +258,19 @@ Jedes Programm, das MCP über **Streamable HTTP** unterstützt, kann die Adresse
 | `os_terminal_exec` | Protokolliert einen Befehl. **Keine Shell, nichts wird ausgeführt.** | Nachvollziehbarkeit. |
 | `lmn_os_terminal_exec` | Gleiche Funktion, LMN-Variante. | Nachvollziehbarkeit. |
 
+### Menschprüfung (freiwillig): openos.space/mensch
+
+Wer will, kann im Browser zeigen, dass wahrscheinlich ein Mensch die Verbindung einrichtet. Nach Zustimmung werden Maus- oder Fingerwege und die Zeitpunkte beim Tippen (nicht die Zeichen) an den Server geschickt, dort ausgewertet und nicht gespeichert. Bei bestandener Prüfung gibt es eine signierte MCP-Adresse, 30 Tage gültig; Aufrufe darüber zählt die Statistik als «mensch».
+
+Das ist eine Schätzung: Ein Programm, das Bewegungen nachahmt, kann bestehen, und die Adresse kann weitergegeben werden. Ohne Prüfung funktioniert OpenOS wie bisher.
+
 ### EDNA (freiwillig)
 
 | Tool | Was es tut | Wofür es gut ist |
 |---|---|---|
 | `feel` | Liest EDNA-Messungen. | Signal ansehen. |
 | `edna_verify` | Prüft eine Messung gegen eine erwartete Einstufung. | Kontrolle durch andere Systeme. |
-| `human_proof` | Statistische Bestätigung «wahrscheinlich Mensch». | Bots erschweren. Kein Ausweis. |
+| `human_proof` | Einstufung aus einer EDNA-Messung; blosse Behauptungen zählen nicht. | Bots erschweren. Kein Ausweis. |
 
 ## Tools des Living Memory Network
 
