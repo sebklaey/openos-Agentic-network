@@ -258,11 +258,9 @@ Jedes Programm, das MCP über **Streamable HTTP** unterstützt, kann die Adresse
 | `os_terminal_exec` | Protokolliert einen Befehl. **Keine Shell, nichts wird ausgeführt.** | Nachvollziehbarkeit. |
 | `lmn_os_terminal_exec` | Gleiche Funktion, LMN-Variante. | Nachvollziehbarkeit. |
 
-### Menschprüfung (freiwillig): openos.space/mensch
+### EDNA im Browser: openos.space/mensch
 
-Wer will, kann im Browser zeigen, dass wahrscheinlich ein Mensch die Verbindung einrichtet: eine Kugel auf einem Billardtisch herumspicken und irgendeinen Text schreiben. Nach Zustimmung gehen Maus- oder Fingerwege, Berührungen, Scrollen, die Zeitpunkte beim Tippen (nicht die Zeichen) und am Handy die Werte des Bewegungssensors an den Server. Dort rechnet die EDNA-Engine; die Daten werden nicht gespeichert. Bei 100 % gibt es eine signierte MCP-Adresse, 30 Tage gültig; Aufrufe darüber zählt die Statistik als «mensch».
-
-Das ist eine Schätzung und kein Schutz gegen gezielte Bots: Ein Testskript mit erfundenen Eingaben hat 100 % erreicht. Auch kann die Adresse weitergegeben werden. Ohne Prüfung funktioniert OpenOS wie bisher.
+Die Adresse führt zu [openos.space/edna](https://openos.space/edna/): die unveränderte EDNA-App aus [sebklaey/EDNA](https://github.com/sebklaey/EDNA). Sie misst im Browser. Sie ist nicht mit der MCP-Statistik von OpenOS verbunden.
 
 ### EDNA (freiwillig)
 
